@@ -7,7 +7,7 @@ This repository is the one shared copy. Lede (Andrew Moore-Crispin) maintains it
 ## Install or update
 
 **Claude on the web or desktop app**
-1. Download `cls-wpbakery-converter.zip` from the latest release: Releases (right-hand side of this page) > newest version > Assets.
+1. Download `cls-wpbakery-converter.zip` from the [latest release](https://github.com/amcink/WPBakery-converter-CLS/releases/latest) (under Assets).
 2. In Claude, click **Plugins** in the left sidebar (or go to claude.ai/plugins).
 3. **If you have an older version** (also called `cls-wpbakery-converter`, or `wpbakery-converter`), remove it there first so you only have one.
 4. Click **Add**, then **Upload plugin**, and choose the zip.

@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.1 (December 9, 2026)
+
+- Fix: Claude rejected the v2.0 zip ("path with invalid characters"). The two post templates are renamed to `blog-post-template.md` and `insights-post-template.md`. No change to how posts are converted.
+
 ## v2.0 (December 9, 2026)
 
 The converter is now a set of scripts with a checker, so output is the same every time.

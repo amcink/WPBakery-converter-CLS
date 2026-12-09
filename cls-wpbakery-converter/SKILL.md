@@ -54,7 +54,7 @@ Paths below are relative to this skill's folder.
 
 **CTA slugs:** `membership`, `fast`, `cls-events`, `cls-savings-program`, `member-voice`, `subscribe-to-mike`.
 
-Templates with the metadata table: `_templates/! MMYY - CLS - Blog - TEMPLATE.md` and `_templates/! MMYY - CLS - Insights - TEMPLATE.md`.
+Templates with the metadata table: `_templates/blog-post-template.md` and `_templates/insights-post-template.md`.
 
 ## Type B (Insights / Member Voice): two manual steps
 
