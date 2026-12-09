@@ -8,10 +8,13 @@ This repository is the one shared copy. Lede (Andrew Moore-Crispin) maintains it
 
 **Claude on the web or desktop app**
 1. Download `cls-wpbakery-converter.zip` from the latest release: Releases (right-hand side of this page) > newest version > Assets.
-2. In Claude, open **Settings > Capabilities** and find the **Skills** section.
-3. **If you have an older version** (also called `cls-wpbakery-converter`, or `wpbakery-converter`), remove it first so you only have one.
-4. Upload the zip.
-5. Make sure **code execution** is turned on in the same Settings page. The skill runs small scripts. If it's off or greyed out, your account may be managed by your organization; ask whoever manages it to turn it on.
+2. In Claude, click **Plugins** in the left sidebar (or go to claude.ai/plugins).
+3. **If you have an older version** (also called `cls-wpbakery-converter`, or `wpbakery-converter`), remove it there first so you only have one.
+4. Click **Add**, then **Upload plugin**, and choose the zip.
+   - If your sidebar shows **Customize** instead of Plugins: Customize > Skills > **+** > **+ Create skill** > **Upload a skill**.
+5. The skill runs small scripts, so **code execution** must be on: Settings > Capabilities > "Code execution and file creation" (may be called "Create and edit files"). If it's off or greyed out, your account may be managed by your organization; ask whoever manages it to turn it on.
+
+Menu names change from time to time; Anthropic's current steps are in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **Claude Code:** copy the `cls-wpbakery-converter` folder into `~/.claude/skills/`, replacing any older copy.
 
